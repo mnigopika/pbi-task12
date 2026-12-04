@@ -157,11 +157,4 @@ MCA Student \| Aspiring Data Analyst
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Turning automobile data into meaningful insights with
-Power BI. 🚘`</strong>`{=html}
-```{=html}
-</p>
-```
+
